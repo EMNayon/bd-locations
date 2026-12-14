@@ -19,9 +19,9 @@ class BdLocationsServiceProvider extends ServiceProvider
             __DIR__.'/../config/bd-locations.php' => config_path('bd-locations.php'),
         ], 'bd-locations-config');
 
-        // Copied into database/migrations with the current timestamp.
+        // Laravel replaces the placeholder date in the name with the publish time.
         $this->publishesMigrations([
-            __DIR__.'/../database/migrations/create_bd_locations_tables.php.stub' => database_path('migrations/create_bd_locations_tables.php'),
+            __DIR__.'/../database/migrations/create_bd_locations_tables.php.stub' => database_path('migrations/2024_01_01_000000_create_bd_locations_tables.php'),
         ], 'bd-locations-migrations');
 
         if (config('bd-locations.routes.enabled')) {

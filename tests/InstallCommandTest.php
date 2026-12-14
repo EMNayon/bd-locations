@@ -22,6 +22,9 @@ class InstallCommandTest extends Orchestra
     {
         $app['config']->set('database.default', 'testing');
         $app['config']->set('database.connections.testing', ['driver' => 'sqlite', 'database' => ':memory:', 'prefix' => '']);
+
+        // On in every new Laravel app (config/database.php), off in Testbench.
+        $app['config']->set('database.migrations.update_date_on_publish', true);
     }
 
     protected function tearDown(): void
@@ -43,6 +46,17 @@ class InstallCommandTest extends Orchestra
 
         $this->assertCount(1, $this->publishedMigrations());
         $this->assertSame(495, Upazila::count());
+    }
+
+    #[Test]
+    public function the_published_migration_gets_the_current_date(): void
+    {
+        $this->artisan('bd-locations:install')->assertSuccessful();
+
+        $name = basename($this->publishedMigrations()[0]);
+
+        $this->assertStringStartsWith(now()->format('Y_m_d_'), $name);
+        $this->assertStringNotContainsString('2024_01_01_000000', $name);
     }
 
     #[Test]
