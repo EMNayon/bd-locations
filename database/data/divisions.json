@@ -1,0 +1,10 @@
+[
+    {"id": 1, "name": "Chattogram", "name_bn": "চট্টগ্রাম", "bbs_code": "BD20", "lat": 22.701308, "lon": 91.705861},
+    {"id": 2, "name": "Rajshahi", "name_bn": "রাজশাহী", "bbs_code": "BD50", "lat": 24.589338, "lon": 89.046363},
+    {"id": 3, "name": "Khulna", "name_bn": "খুলনা", "bbs_code": "BD40", "lat": 22.837718, "lon": 89.304779},
+    {"id": 4, "name": "Barishal", "name_bn": "বরিশাল", "bbs_code": "BD10", "lat": 22.392843, "lon": 90.406395},
+    {"id": 5, "name": "Sylhet", "name_bn": "সিলেট", "bbs_code": "BD60", "lat": 24.715289, "lon": 91.664713},
+    {"id": 6, "name": "Dhaka", "name_bn": "ঢাকা", "bbs_code": "BD30", "lat": 23.839021, "lon": 90.242159},
+    {"id": 7, "name": "Rangpur", "name_bn": "রংপুর", "bbs_code": "BD55", "lat": 25.780421, "lon": 89.054095},
+    {"id": 8, "name": "Mymensingh", "name_bn": "ময়মনসিংহ", "bbs_code": "BD45", "lat": 24.84783, "lon": 90.381745}
+]
